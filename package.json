@@ -1,0 +1,27 @@
+{
+  "name": "local-mcp-test",
+  "version": "1.0.0",
+  "description": "MCP server with list skills and read skill tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target bun --minify",
+    "dev": "bun run src/index.ts",
+    "start": "bun run dist/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector bun run dev"
+  },
+  "keywords": [
+    "mcp",
+    "server",
+    "skills"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}
